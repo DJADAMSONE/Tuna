@@ -26,6 +26,8 @@ Tuna brings familiar playlist organisation, colourful waveforms, fast track sele
 | macOS Intel | Intel · macOS 12 Monterey or later | 0.1.80 Beta · build 81 | [Download](https://adamsonesoft.store/assets/downloads/tuna/intel/Tuna-0.1.80-build81-Intel.dmg) |
 | Windows x64 | Windows 10 / 11 · x64 | 0.1.38 Beta · build 39 | [Download](https://adamsonesoft.store/tuna-win/Tuna-Windows-x64-0.1.38-b39-Setup.exe) |
 
+**[Download from GitHub Releases (installers and SHA-256)](https://github.com/DJADAMSONE/Tuna/releases)**
+
 ## Features
 
 - Local music library with nested folders, playlists, favourites, search and playback history. Save a day of history as a playlist.

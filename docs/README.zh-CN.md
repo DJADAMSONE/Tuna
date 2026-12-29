@@ -26,6 +26,8 @@ Tuna 将熟悉的播放列表管理、彩色波形、快速曲目选择和独立
 | macOS Intel | Intel · macOS 12 Monterey 或更高版本 | 0.1.80 Beta · build 81 | [下载](https://adamsonesoft.store/assets/downloads/tuna/intel/Tuna-0.1.80-build81-Intel.dmg) |
 | Windows x64 | Windows 10 / 11 · x64 | 0.1.38 Beta · build 39 | [下载](https://adamsonesoft.store/tuna-win/Tuna-Windows-x64-0.1.38-b39-Setup.exe) |
 
+**[GitHub Releases 安装包和 SHA-256 校验值](https://github.com/DJADAMSONE/Tuna/releases)**
+
 ## 主要功能
 
 - 本地音乐资料库，支持多级文件夹、播放列表、收藏、搜索和播放历史，可将某一天的历史保存为播放列表。

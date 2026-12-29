@@ -26,6 +26,8 @@ Tuna vereint vertraute Playlist-Verwaltung, farbige Wellenformen, schnelle Titel
 | macOS Intel | Intel · macOS 12 Monterey oder neuer | 0.1.80 Beta · build 81 | [Herunterladen](https://adamsonesoft.store/assets/downloads/tuna/intel/Tuna-0.1.80-build81-Intel.dmg) |
 | Windows x64 | Windows 10 / 11 · x64 | 0.1.38 Beta · build 39 | [Herunterladen](https://adamsonesoft.store/tuna-win/Tuna-Windows-x64-0.1.38-b39-Setup.exe) |
 
+**[Installationsdateien und SHA-256 auf GitHub Releases](https://github.com/DJADAMSONE/Tuna/releases)**
+
 ## Funktionen
 
 - Lokale Musikbibliothek mit Ordnerstruktur, Playlists, Favoriten, Suche und Wiedergabeverlauf. Ein Tag lässt sich als Playlist speichern.

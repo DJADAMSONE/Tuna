@@ -26,6 +26,8 @@ Tuna reúne la gestión familiar de listas, formas de onda en color, selección 
 | macOS Intel | Intel · macOS 12 Monterey o posterior | 0.1.80 Beta · build 81 | [Descargar](https://adamsonesoft.store/assets/downloads/tuna/intel/Tuna-0.1.80-build81-Intel.dmg) |
 | Windows x64 | Windows 10 / 11 · x64 | 0.1.38 Beta · build 39 | [Descargar](https://adamsonesoft.store/tuna-win/Tuna-Windows-x64-0.1.38-b39-Setup.exe) |
 
+**[Instaladores y SHA-256 en GitHub Releases](https://github.com/DJADAMSONE/Tuna/releases)**
+
 ## Funciones
 
 - Biblioteca local con carpetas, listas, favoritos, búsqueda e historial. Guarda un día del historial como lista.

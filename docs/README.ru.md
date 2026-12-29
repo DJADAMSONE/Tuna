@@ -26,6 +26,8 @@ Tuna объединяет привычное управление плейлис
 | macOS Intel | Intel · macOS 12 Monterey или новее | 0.1.80 Beta · build 81 | [Скачать](https://adamsonesoft.store/assets/downloads/tuna/intel/Tuna-0.1.80-build81-Intel.dmg) |
 | Windows x64 | Windows 10 / 11 · x64 | 0.1.38 Beta · build 39 | [Скачать](https://adamsonesoft.store/tuna-win/Tuna-Windows-x64-0.1.38-b39-Setup.exe) |
 
+**[Установщики на GitHub Releases и контрольные суммы SHA-256](https://github.com/DJADAMSONE/Tuna/releases)**
+
 ## Возможности
 
 - Локальная медиатека с деревом папок, плейлистами, избранным, поиском и историей. День истории можно сохранить как плейлист.
