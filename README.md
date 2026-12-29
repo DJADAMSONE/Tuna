@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/tuna-icon.png" alt="Tuna" width="132" />
+  <img src="assets/tuna-app-icon.png" alt="Tuna" width="132" />
 </p>
 
 # Tuna
