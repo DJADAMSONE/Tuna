@@ -1,0 +1,48 @@
+<p align="center">
+  <img src="../assets/tuna-icon.png" alt="Tuna" width="132" />
+</p>
+
+# Tuna
+
+**Libreria musicale e riproduzione per eventi dal vivo**
+
+[English](../README.md) · [Русский](../docs/README.ru.md) · [Deutsch](../docs/README.de.md) · [Español](../docs/README.es.md) · [Français](../docs/README.fr.md) · **Italiano** · [简体中文](../docs/README.zh-CN.md)
+
+Tuna riunisce gestione delle playlist, forme d’onda colorate, selezione rapida dei brani e preascolto indipendente in un lettore nativo. Per tecnici del suono, presentatori, DJ e tutti coloro che gestiscono musica locale. Gratuito, senza registrazione né chiave di attivazione.
+
+> Beta pubblica: prova l’applicazione sul tuo computer prima di un evento importante.
+
+## Demo dell’interfaccia
+
+[![Tuna interface](../assets/tuna-demo-poster.webp)](https://adamsonesoft.store/assets/tuna/tuna-interface-demo-window-20261229.mp4)
+
+63,5 secondi della vera interfaccia macOS: playlist, SYNC, editor, Cue, coda, cronologia, diagnostica, impostazioni e radio. Video senza audio, montato per ridurre le attese. **[Guarda il video](https://adamsonesoft.store/assets/tuna/tuna-interface-demo-window-20261229.mp4)** · [MP4 (GitHub)](../assets/tuna-demo.mp4)
+
+## Download
+
+| Piattaforma | Requisiti | Versione | Scarica |
+|---|---|---|---|
+| macOS ARM | Apple Silicon · macOS 14 Sonoma o successivo | 0.1.80 Beta · build 81 | [Scarica](https://adamsonesoft.store/assets/downloads/tuna/Tuna-0.1.80-build81-Apple-Silicon.dmg) |
+| macOS Intel | Intel · macOS 12 Monterey o successivo | 0.1.80 Beta · build 81 | [Scarica](https://adamsonesoft.store/assets/downloads/tuna/intel/Tuna-0.1.80-build81-Intel.dmg) |
+| Windows x64 | Windows 10 / 11 · x64 | 0.1.38 Beta · build 39 | [Scarica](https://adamsonesoft.store/tuna-win/Tuna-Windows-x64-0.1.38-b39-Setup.exe) |
+
+## Funzionalità
+
+- Libreria musicale locale con cartelle, playlist, preferiti, ricerca e cronologia. Salva un giorno della cronologia come playlist.
+- Forme d’onda multicolore dettagliate, sezioni musicali e griglie ritmiche; zoom fino a 48×.
+- Transizioni SYNC di 1, 2, 4, 8, 12, 16 o 32 battute mantenendo l’intonazione; algoritmi Signalsmith e Standard.
+- Punti Cue 1–8, preascolto indipendente, coda e editor con equalizzatore, compressore e limiti di riproduzione.
+- Diagnostica della libreria: file mancanti, griglie ritmiche, analisi della forma d’onda e della struttura, ricerca delle copertine.
+- Radio Internet con elenchi delle stazioni per paese e riproduzione dal vivo.
+
+## Link utili
+
+- [Sito ufficiale di Tuna](https://adamsonesoft.store/products/tuna)
+- [Installazione e supporto](https://adamsonesoft.store/support/tuna)
+- [Note di rilascio](https://adamsonesoft.store/products/tuna#changes)
+- [Privacy, informazioni legali e licenze di terze parti](https://adamsonesoft.store/legal)
+- [Segnala un problema](https://github.com/DJADAMSONE/Tuna/issues)
+
+## Distribuzione
+
+Tuna è distribuito gratuitamente come applicazione compilata. Il codice sorgente non è pubblicato in questo repository, che contiene documentazione pubblica e materiale dimostrativo. I componenti di terze parti mantengono le proprie licenze; consulta le informazioni legali sul sito ufficiale. © ADAMSONE SOFT.
