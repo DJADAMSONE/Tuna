@@ -16,7 +16,7 @@ Tuna 将熟悉的播放列表管理、彩色波形、快速曲目选择和独立
 
 [![Tuna interface](../assets/tuna-demo-poster.webp)](https://adamsonesoft.store/assets/tuna/tuna-interface-demo-window-20261229.mp4)
 
-63.5 秒真实 macOS 界面展示：播放列表、SYNC、编辑器、Cue、队列、历史、诊断、设置及网络电台。视频无声，已剪去等待时间。 **[观看视频](https://adamsonesoft.store/assets/tuna/tuna-interface-demo-window-20261229.mp4)** · [MP4 (GitHub)](../assets/tuna-demo.mp4)
+**[观看视频](https://adamsonesoft.store/assets/tuna/tuna-interface-demo-window-20261229.mp4)** · [MP4 (GitHub)](../assets/tuna-demo.mp4)
 
 ## 下载
 

@@ -16,7 +16,7 @@ Tuna объединяет привычное управление плейлис
 
 [![Tuna interface](../assets/tuna-demo-poster.webp)](https://adamsonesoft.store/assets/tuna/tuna-interface-demo-window-20261229.mp4)
 
-63,5 секунды реального интерфейса macOS: плейлисты, SYNC, редактор, Cue, очередь, история, диагностика, настройки и радио. Ролик без звука, паузы сокращены монтажом. **[Смотреть видео](https://adamsonesoft.store/assets/tuna/tuna-interface-demo-window-20261229.mp4)** · [MP4 (GitHub)](../assets/tuna-demo.mp4)
+**[Смотреть видео](https://adamsonesoft.store/assets/tuna/tuna-interface-demo-window-20261229.mp4)** · [MP4 (GitHub)](../assets/tuna-demo.mp4)
 
 ## Скачать
 

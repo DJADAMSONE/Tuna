@@ -16,7 +16,7 @@ Tuna brings familiar playlist organisation, colourful waveforms, fast track sele
 
 [![Tuna interface](assets/tuna-demo-poster.webp)](https://adamsonesoft.store/assets/tuna/tuna-interface-demo-window-20261229.mp4)
 
-63.5 seconds of the real macOS interface: playlists, SYNC, track editing, cue points, queue, history, diagnostics, settings and live radio. The demonstration is silent and edited for length. **[Watch the video](https://adamsonesoft.store/assets/tuna/tuna-interface-demo-window-20261229.mp4)** · [MP4 (GitHub)](assets/tuna-demo.mp4)
+**[Watch the video](https://adamsonesoft.store/assets/tuna/tuna-interface-demo-window-20261229.mp4)** · [MP4 (GitHub)](assets/tuna-demo.mp4)
 
 ## Downloads
 

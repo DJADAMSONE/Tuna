@@ -16,7 +16,7 @@ Tuna réunit une gestion intuitive des playlists, des formes d’onde colorées,
 
 [![Tuna interface](../assets/tuna-demo-poster.webp)](https://adamsonesoft.store/assets/tuna/tuna-interface-demo-window-20261229.mp4)
 
-63,5 secondes de la véritable interface macOS : playlists, SYNC, éditeur, Cue, file d’attente, historique, diagnostic, réglages et radio. Vidéo muette, montée pour réduire les attentes. **[Regarder la vidéo](https://adamsonesoft.store/assets/tuna/tuna-interface-demo-window-20261229.mp4)** · [MP4 (GitHub)](../assets/tuna-demo.mp4)
+**[Regarder la vidéo](https://adamsonesoft.store/assets/tuna/tuna-interface-demo-window-20261229.mp4)** · [MP4 (GitHub)](../assets/tuna-demo.mp4)
 
 ## Téléchargements
 

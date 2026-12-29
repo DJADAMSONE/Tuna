@@ -16,7 +16,7 @@ Tuna reúne la gestión familiar de listas, formas de onda en color, selección 
 
 [![Tuna interface](../assets/tuna-demo-poster.webp)](https://adamsonesoft.store/assets/tuna/tuna-interface-demo-window-20261229.mp4)
 
-63,5 segundos de la interfaz real de macOS: listas, SYNC, editor, Cue, cola, historial, diagnóstico, ajustes y radio. Vídeo sin sonido, editado para reducir las esperas. **[Ver el vídeo](https://adamsonesoft.store/assets/tuna/tuna-interface-demo-window-20261229.mp4)** · [MP4 (GitHub)](../assets/tuna-demo.mp4)
+**[Ver el vídeo](https://adamsonesoft.store/assets/tuna/tuna-interface-demo-window-20261229.mp4)** · [MP4 (GitHub)](../assets/tuna-demo.mp4)
 
 ## Descargas
 
