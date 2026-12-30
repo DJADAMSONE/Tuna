@@ -22,9 +22,9 @@ Tuna brings familiar playlist organisation, colourful waveforms, fast track sele
 
 | Platform | Requirements | Version | Download |
 |---|---|---|---|
-| macOS ARM | Apple Silicon · macOS 14 Sonoma or later | 0.1.80 Beta · build 81 | [Download](https://adamsonesoft.store/assets/downloads/tuna/Tuna-0.1.80-build81-Apple-Silicon.dmg) |
-| macOS Intel | Intel · macOS 12 Monterey or later | 0.1.80 Beta · build 81 | [Download](https://adamsonesoft.store/assets/downloads/tuna/intel/Tuna-0.1.80-build81-Intel.dmg) |
-| Windows x64 | Windows 10 / 11 · x64 | 0.1.38 Beta · build 39 | [Download](https://adamsonesoft.store/tuna-win/Tuna-Windows-x64-0.1.38-b39-Setup.exe) |
+| macOS ARM | Apple Silicon · macOS 14 Sonoma or later | 0.1.81 Beta · build 82 | [Download](https://adamsonesoft.store/assets/downloads/tuna/Tuna-0.1.81-build82-Apple-Silicon.dmg) |
+| macOS Intel | Intel · macOS 12 Monterey or later | 0.1.81 Beta · build 82 | [Download](https://adamsonesoft.store/assets/downloads/tuna/intel/Tuna-0.1.81-build82-Intel.dmg) |
+| Windows x64 | Windows 10 / 11 · x64 | 0.1.39 Beta · build 40 | [Download](https://adamsonesoft.store/tuna-win/Tuna-Windows-x64-0.1.39-b40-Setup.exe) |
 
 **[Download from GitHub Releases (installers and SHA-256)](https://github.com/DJADAMSONE/Tuna/releases)**
 
@@ -36,6 +36,13 @@ Tuna brings familiar playlist organisation, colourful waveforms, fast track sele
 - Cue points 1–8, independent preview monitoring, queue and track editor with EQ, compressor and playback boundaries.
 - Library diagnostics: missing files, beatgrids, waveform and structure analysis, and artwork search.
 - Internet radio with station lists by country and live playback.
+- Continuous repeat playback for tracks and playlists with SYNC and an updated queue.
+- MIDI Learn, controller LED feedback (when supported), an optional 0 dB volume cap, selection and seek encoders, accelerated navigation and track loading.
+- Expandable performance panel: smooth DUCK with optional speech EQ and eight independent jingle slots with drag and drop, loops, dedicated volume and JINGLE SYNC.
+
+## What's new · 0.1.81 / 0.1.39
+
+[Read the full release notes](docs/RELEASE-NOTES-0.1.81-0.1.39.md#english)
 
 ## Useful links
 

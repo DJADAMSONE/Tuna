@@ -22,9 +22,9 @@ Tuna объединяет привычное управление плейлис
 
 | Платформа | Требования | Версия | Скачать |
 |---|---|---|---|
-| macOS ARM | Apple Silicon · macOS 14 Sonoma или новее | 0.1.80 Beta · build 81 | [Скачать](https://adamsonesoft.store/assets/downloads/tuna/Tuna-0.1.80-build81-Apple-Silicon.dmg) |
-| macOS Intel | Intel · macOS 12 Monterey или новее | 0.1.80 Beta · build 81 | [Скачать](https://adamsonesoft.store/assets/downloads/tuna/intel/Tuna-0.1.80-build81-Intel.dmg) |
-| Windows x64 | Windows 10 / 11 · x64 | 0.1.38 Beta · build 39 | [Скачать](https://adamsonesoft.store/tuna-win/Tuna-Windows-x64-0.1.38-b39-Setup.exe) |
+| macOS ARM | Apple Silicon · macOS 14 Sonoma или новее | 0.1.81 Beta · build 82 | [Скачать](https://adamsonesoft.store/assets/downloads/tuna/Tuna-0.1.81-build82-Apple-Silicon.dmg) |
+| macOS Intel | Intel · macOS 12 Monterey или новее | 0.1.81 Beta · build 82 | [Скачать](https://adamsonesoft.store/assets/downloads/tuna/intel/Tuna-0.1.81-build82-Intel.dmg) |
+| Windows x64 | Windows 10 / 11 · x64 | 0.1.39 Beta · build 40 | [Скачать](https://adamsonesoft.store/tuna-win/Tuna-Windows-x64-0.1.39-b40-Setup.exe) |
 
 **[Установщики на GitHub Releases и контрольные суммы SHA-256](https://github.com/DJADAMSONE/Tuna/releases)**
 
@@ -36,6 +36,13 @@ Tuna объединяет привычное управление плейлис
 - Cue-точки 1–8, отдельное предпрослушивание, очередь и редактор трека с эквалайзером, компрессором и границами воспроизведения.
 - Диагностика медиатеки: потерянные файлы, тактовые сетки, анализ волны и структуры, поиск обложек.
 - Интернет-радио со списками станций по странам и прямым эфиром.
+- Непрерывный повтор трека или плейлиста со сведением SYNC и обновляемой очередью.
+- MIDI Learn, обратная связь с индикаторами совместимых контроллеров, ограничение громкости до 0 дБ, энкодеры выбора и перемотки, ускоренная навигация и загрузка трека.
+- Выдвижная панель: плавное приглушение DUCK с опциональным вырезом под голос и восемь независимых джинглов с перетаскиванием, повтором, отдельной громкостью и JINGLE SYNC.
+
+## Что нового · 0.1.81 / 0.1.39
+
+[Подробнее об изменениях](RELEASE-NOTES-0.1.81-0.1.39.md#русский)
 
 ## Полезные ссылки
 

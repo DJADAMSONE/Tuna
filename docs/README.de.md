@@ -22,9 +22,9 @@ Tuna vereint vertraute Playlist-Verwaltung, farbige Wellenformen, schnelle Titel
 
 | Plattform | Voraussetzungen | Version | Herunterladen |
 |---|---|---|---|
-| macOS ARM | Apple Silicon · macOS 14 Sonoma oder neuer | 0.1.80 Beta · build 81 | [Herunterladen](https://adamsonesoft.store/assets/downloads/tuna/Tuna-0.1.80-build81-Apple-Silicon.dmg) |
-| macOS Intel | Intel · macOS 12 Monterey oder neuer | 0.1.80 Beta · build 81 | [Herunterladen](https://adamsonesoft.store/assets/downloads/tuna/intel/Tuna-0.1.80-build81-Intel.dmg) |
-| Windows x64 | Windows 10 / 11 · x64 | 0.1.38 Beta · build 39 | [Herunterladen](https://adamsonesoft.store/tuna-win/Tuna-Windows-x64-0.1.38-b39-Setup.exe) |
+| macOS ARM | Apple Silicon · macOS 14 Sonoma oder neuer | 0.1.81 Beta · build 82 | [Herunterladen](https://adamsonesoft.store/assets/downloads/tuna/Tuna-0.1.81-build82-Apple-Silicon.dmg) |
+| macOS Intel | Intel · macOS 12 Monterey oder neuer | 0.1.81 Beta · build 82 | [Herunterladen](https://adamsonesoft.store/assets/downloads/tuna/intel/Tuna-0.1.81-build82-Intel.dmg) |
+| Windows x64 | Windows 10 / 11 · x64 | 0.1.39 Beta · build 40 | [Herunterladen](https://adamsonesoft.store/tuna-win/Tuna-Windows-x64-0.1.39-b40-Setup.exe) |
 
 **[Installationsdateien und SHA-256 auf GitHub Releases](https://github.com/DJADAMSONE/Tuna/releases)**
 
@@ -36,6 +36,13 @@ Tuna vereint vertraute Playlist-Verwaltung, farbige Wellenformen, schnelle Titel
 - Cue-Punkte 1–8, unabhängiges Vorhören, Warteschlange und Track-Editor mit EQ, Kompressor und Wiedergabegrenzen.
 - Bibliotheksdiagnose: fehlende Dateien, Beatgrids, Wellenform- und Strukturanalyse sowie Coversuche.
 - Internetradio mit Senderlisten nach Ländern und Live-Wiedergabe.
+- Nahtlose Wiederholung eines Titels oder einer Playlist mit SYNC und aktualisierter Warteschlange.
+- MIDI-Learn, LED-Rückmeldung kompatibler Controller, optionales 0-dB-Limit, Encoder für Auswahl und Positionssuche, beschleunigte Navigation und Titelladen.
+- Ausklappbare Bedienleiste: stufenloses DUCK mit optionalem Sprach-EQ sowie acht unabhängige Jingles mit Drag-and-drop, Loops, eigenem Pegel und JINGLE SYNC.
+
+## Neue Funktionen · 0.1.81 / 0.1.39
+
+[Vollständige Versionshinweise](RELEASE-NOTES-0.1.81-0.1.39.md#deutsch)
 
 ## Nützliche Links
 

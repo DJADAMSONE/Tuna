@@ -22,9 +22,9 @@ Tuna reúne la gestión familiar de listas, formas de onda en color, selección 
 
 | Plataforma | Requisitos | Versión | Descargar |
 |---|---|---|---|
-| macOS ARM | Apple Silicon · macOS 14 Sonoma o posterior | 0.1.80 Beta · build 81 | [Descargar](https://adamsonesoft.store/assets/downloads/tuna/Tuna-0.1.80-build81-Apple-Silicon.dmg) |
-| macOS Intel | Intel · macOS 12 Monterey o posterior | 0.1.80 Beta · build 81 | [Descargar](https://adamsonesoft.store/assets/downloads/tuna/intel/Tuna-0.1.80-build81-Intel.dmg) |
-| Windows x64 | Windows 10 / 11 · x64 | 0.1.38 Beta · build 39 | [Descargar](https://adamsonesoft.store/tuna-win/Tuna-Windows-x64-0.1.38-b39-Setup.exe) |
+| macOS ARM | Apple Silicon · macOS 14 Sonoma o posterior | 0.1.81 Beta · build 82 | [Descargar](https://adamsonesoft.store/assets/downloads/tuna/Tuna-0.1.81-build82-Apple-Silicon.dmg) |
+| macOS Intel | Intel · macOS 12 Monterey o posterior | 0.1.81 Beta · build 82 | [Descargar](https://adamsonesoft.store/assets/downloads/tuna/intel/Tuna-0.1.81-build82-Intel.dmg) |
+| Windows x64 | Windows 10 / 11 · x64 | 0.1.39 Beta · build 40 | [Descargar](https://adamsonesoft.store/tuna-win/Tuna-Windows-x64-0.1.39-b40-Setup.exe) |
 
 **[Instaladores y SHA-256 en GitHub Releases](https://github.com/DJADAMSONE/Tuna/releases)**
 
@@ -36,6 +36,13 @@ Tuna reúne la gestión familiar de listas, formas de onda en color, selección 
 - Puntos Cue 1–8, preescucha independiente, cola y editor con ecualizador, compresor y límites de reproducción.
 - Diagnóstico de la biblioteca: archivos ausentes, cuadrículas rítmicas, análisis de onda y estructura y búsqueda de carátulas.
 - Radio por internet con emisoras por países y reproducción en directo.
+- Repetición continua de pistas o listas con SYNC y actualización de la cola.
+- MIDI Learn, retorno LED en controladores compatibles, límite opcional de 0 dB, encoders de selección y búsqueda, navegación acelerada y carga de pistas.
+- Panel desplegable: DUCK gradual con ecualización de voz opcional y ocho jingles independientes con arrastrar y soltar, bucles, volumen propio y JINGLE SYNC.
+
+## Novedades · 0.1.81 / 0.1.39
+
+[Notas de versión completas](RELEASE-NOTES-0.1.81-0.1.39.md#español)
 
 ## Enlaces útiles
 

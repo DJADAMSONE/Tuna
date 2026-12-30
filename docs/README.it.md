@@ -22,9 +22,9 @@ Tuna riunisce gestione delle playlist, forme d’onda colorate, selezione rapida
 
 | Piattaforma | Requisiti | Versione | Scarica |
 |---|---|---|---|
-| macOS ARM | Apple Silicon · macOS 14 Sonoma o successivo | 0.1.80 Beta · build 81 | [Scarica](https://adamsonesoft.store/assets/downloads/tuna/Tuna-0.1.80-build81-Apple-Silicon.dmg) |
-| macOS Intel | Intel · macOS 12 Monterey o successivo | 0.1.80 Beta · build 81 | [Scarica](https://adamsonesoft.store/assets/downloads/tuna/intel/Tuna-0.1.80-build81-Intel.dmg) |
-| Windows x64 | Windows 10 / 11 · x64 | 0.1.38 Beta · build 39 | [Scarica](https://adamsonesoft.store/tuna-win/Tuna-Windows-x64-0.1.38-b39-Setup.exe) |
+| macOS ARM | Apple Silicon · macOS 14 Sonoma o successivo | 0.1.81 Beta · build 82 | [Scarica](https://adamsonesoft.store/assets/downloads/tuna/Tuna-0.1.81-build82-Apple-Silicon.dmg) |
+| macOS Intel | Intel · macOS 12 Monterey o successivo | 0.1.81 Beta · build 82 | [Scarica](https://adamsonesoft.store/assets/downloads/tuna/intel/Tuna-0.1.81-build82-Intel.dmg) |
+| Windows x64 | Windows 10 / 11 · x64 | 0.1.39 Beta · build 40 | [Scarica](https://adamsonesoft.store/tuna-win/Tuna-Windows-x64-0.1.39-b40-Setup.exe) |
 
 **[Installer e SHA-256 su GitHub Releases](https://github.com/DJADAMSONE/Tuna/releases)**
 
@@ -36,6 +36,13 @@ Tuna riunisce gestione delle playlist, forme d’onda colorate, selezione rapida
 - Punti Cue 1–8, preascolto indipendente, coda e editor con equalizzatore, compressore e limiti di riproduzione.
 - Diagnostica della libreria: file mancanti, griglie ritmiche, analisi della forma d’onda e della struttura, ricerca delle copertine.
 - Radio Internet con elenchi delle stazioni per paese e riproduzione dal vivo.
+- Ripetizione continua di un brano o di una playlist con SYNC e coda aggiornata.
+- MIDI Learn, feedback LED dei controller compatibili, limite opzionale a 0 dB, encoder di selezione e ricerca, navigazione accelerata e caricamento dei brani.
+- Pannello a scomparsa: DUCK graduale con filtro vocale opzionale e otto jingle indipendenti con trascinamento, loop, volume dedicato e JINGLE SYNC.
+
+## Novità · 0.1.81 / 0.1.39
+
+[Note di rilascio complete](RELEASE-NOTES-0.1.81-0.1.39.md#italiano)
 
 ## Link utili
 

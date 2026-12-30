@@ -22,9 +22,9 @@ Tuna réunit une gestion intuitive des playlists, des formes d’onde colorées,
 
 | Plateforme | Configuration requise | Version | Télécharger |
 |---|---|---|---|
-| macOS ARM | Apple Silicon · macOS 14 Sonoma ou ultérieur | 0.1.80 Beta · build 81 | [Télécharger](https://adamsonesoft.store/assets/downloads/tuna/Tuna-0.1.80-build81-Apple-Silicon.dmg) |
-| macOS Intel | Intel · macOS 12 Monterey ou ultérieur | 0.1.80 Beta · build 81 | [Télécharger](https://adamsonesoft.store/assets/downloads/tuna/intel/Tuna-0.1.80-build81-Intel.dmg) |
-| Windows x64 | Windows 10 / 11 · x64 | 0.1.38 Beta · build 39 | [Télécharger](https://adamsonesoft.store/tuna-win/Tuna-Windows-x64-0.1.38-b39-Setup.exe) |
+| macOS ARM | Apple Silicon · macOS 14 Sonoma ou ultérieur | 0.1.81 Beta · build 82 | [Télécharger](https://adamsonesoft.store/assets/downloads/tuna/Tuna-0.1.81-build82-Apple-Silicon.dmg) |
+| macOS Intel | Intel · macOS 12 Monterey ou ultérieur | 0.1.81 Beta · build 82 | [Télécharger](https://adamsonesoft.store/assets/downloads/tuna/intel/Tuna-0.1.81-build82-Intel.dmg) |
+| Windows x64 | Windows 10 / 11 · x64 | 0.1.39 Beta · build 40 | [Télécharger](https://adamsonesoft.store/tuna-win/Tuna-Windows-x64-0.1.39-b40-Setup.exe) |
 
 **[Installateurs et SHA-256 sur GitHub Releases](https://github.com/DJADAMSONE/Tuna/releases)**
 
@@ -36,6 +36,13 @@ Tuna réunit une gestion intuitive des playlists, des formes d’onde colorées,
 - Points Cue 1–8, préécoute indépendante, file d’attente et éditeur de pistes avec égaliseur, compresseur et limites de lecture.
 - Diagnostic de la bibliothèque : fichiers manquants, grilles rythmiques, analyse des formes d’onde et de la structure, recherche de pochettes.
 - Radio Internet avec listes de stations par pays et lecture en direct.
+- Répétition continue d’un titre ou d’une playlist avec SYNC et file d’attente actualisée.
+- MIDI Learn, retour LED pour les contrôleurs compatibles, limite facultative à 0 dB, encodeurs de sélection et de déplacement, navigation accélérée et chargement de titres.
+- Panneau escamotable : DUCK progressif avec égalisation de la voix facultative et huit jingles indépendants avec glisser-déposer, boucles, volume dédié et JINGLE SYNC.
+
+## Nouveautés · 0.1.81 / 0.1.39
+
+[Notes de version complètes](RELEASE-NOTES-0.1.81-0.1.39.md#français)
 
 ## Liens utiles
 
