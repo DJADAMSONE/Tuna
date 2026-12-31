@@ -22,8 +22,8 @@ Tuna réunit une gestion intuitive des playlists, des formes d’onde colorées,
 
 | Plateforme | Configuration requise | Version | Télécharger |
 |---|---|---|---|
-| macOS ARM | Apple Silicon · macOS 14 Sonoma ou ultérieur | 0.1.82 Beta · build 83 | [Télécharger](https://adamsonesoft.store/assets/downloads/tuna/Tuna-0.1.82-build83-Apple-Silicon.dmg) |
-| macOS Intel | Intel · macOS 12 Monterey ou ultérieur | 0.1.82 Beta · build 83 | [Télécharger](https://adamsonesoft.store/assets/downloads/tuna/intel/Tuna-0.1.82-build83-Intel.dmg) |
+| macOS ARM | Apple Silicon · macOS 14 Sonoma ou ultérieur | 0.1.83 Beta · build 84 | [Télécharger](https://adamsonesoft.store/assets/downloads/tuna/Tuna-0.1.83-build84-Apple-Silicon.dmg) |
+| macOS Intel | Intel · macOS 12 Monterey ou ultérieur | 0.1.83 Beta · build 84 | [Télécharger](https://adamsonesoft.store/assets/downloads/tuna/intel/Tuna-0.1.83-build84-Intel.dmg) |
 | Windows x64 | Windows 10 / 11 · x64 | 0.1.40 Beta · build 41 | [Télécharger](https://adamsonesoft.store/tuna-win/Tuna-Windows-x64-0.1.40-b41-Setup.exe) |
 
 **[Installateurs et SHA-256 sur GitHub Releases](https://github.com/DJADAMSONE/Tuna/releases)**
@@ -41,9 +41,9 @@ Tuna réunit une gestion intuitive des playlists, des formes d’onde colorées,
 - Panneau escamotable : DUCK progressif avec égalisation de la voix facultative et 32 emplacements de jingles indépendants dans quatre banques, avec glisser-déposer, boucles, volume dédié et JINGLE SYNC. MIDI Slot 1–8 suit la banque active.
 - Affichage de la tonalité en Open Key, Camelot ou notation musicale ; navigation et sauvegarde automatique dans l’éditeur de pistes.
 
-## Nouveautés · 0.1.82 / 0.1.40
+## Nouveautés · 0.1.83 / 0.1.40
 
-[Notes de version complètes](RELEASE-NOTES-0.1.82-0.1.40.md#français)
+[Notes de version complètes](RELEASE-NOTES-0.1.83-0.1.40.md#français)
 
 ## Liens utiles
 
