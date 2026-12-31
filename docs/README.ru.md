@@ -22,8 +22,8 @@ Tuna объединяет привычное управление плейлис
 
 | Платформа | Требования | Версия | Скачать |
 |---|---|---|---|
-| macOS ARM | Apple Silicon · macOS 14 Sonoma или новее | 0.1.83 Beta · build 84 | [Скачать](https://adamsonesoft.store/assets/downloads/tuna/Tuna-0.1.83-build84-Apple-Silicon.dmg) |
-| macOS Intel | Intel · macOS 12 Monterey или новее | 0.1.83 Beta · build 84 | [Скачать](https://adamsonesoft.store/assets/downloads/tuna/intel/Tuna-0.1.83-build84-Intel.dmg) |
+| macOS ARM | Apple Silicon · macOS 14 Sonoma или новее | 0.1.84 Beta · build 85 | [Скачать](https://adamsonesoft.store/assets/downloads/tuna/Tuna-0.1.84-build85-Apple-Silicon.dmg) |
+| macOS Intel | Intel · macOS 12 Monterey или новее | 0.1.84 Beta · build 85 | [Скачать](https://adamsonesoft.store/assets/downloads/tuna/intel/Tuna-0.1.84-build85-Intel.dmg) |
 | Windows x64 | Windows 10 / 11 · x64 | 0.1.40 Beta · build 41 | [Скачать](https://adamsonesoft.store/tuna-win/Tuna-Windows-x64-0.1.40-b41-Setup.exe) |
 
 **[Установщики на GitHub Releases и контрольные суммы SHA-256](https://github.com/DJADAMSONE/Tuna/releases)**
@@ -41,9 +41,9 @@ Tuna объединяет привычное управление плейлис
 - Выдвижная панель: плавное приглушение DUCK с опциональным вырезом под голос и 32 независимых слота джинглов в четырёх банках с перетаскиванием, повтором, отдельной громкостью и JINGLE SYNC. MIDI Slot 1–8 управляет активным банком.
 - Отображение тональностей в Open Key, Camelot или музыкальном формате; стрелки и автоматическое сохранение в редакторе трека.
 
-## Что нового · 0.1.83 / 0.1.40
+## Что нового · 0.1.84 / 0.1.40
 
-[Подробнее об изменениях](RELEASE-NOTES-0.1.83-0.1.40.md#русский)
+[Подробнее об изменениях](RELEASE-NOTES-0.1.84-0.1.40.md#русский)
 
 ## Полезные ссылки
 
