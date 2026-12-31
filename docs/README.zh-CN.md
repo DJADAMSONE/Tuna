@@ -22,9 +22,9 @@ Tuna 将熟悉的播放列表管理、彩色波形、快速曲目选择和独立
 
 | 平台 | 系统要求 | 版本 | 下载 |
 |---|---|---|---|
-| macOS ARM | Apple Silicon · macOS 14 Sonoma 或更高版本 | 0.1.81 Beta · build 82 | [下载](https://adamsonesoft.store/assets/downloads/tuna/Tuna-0.1.81-build82-Apple-Silicon.dmg) |
-| macOS Intel | Intel · macOS 12 Monterey 或更高版本 | 0.1.81 Beta · build 82 | [下载](https://adamsonesoft.store/assets/downloads/tuna/intel/Tuna-0.1.81-build82-Intel.dmg) |
-| Windows x64 | Windows 10 / 11 · x64 | 0.1.39 Beta · build 40 | [下载](https://adamsonesoft.store/tuna-win/Tuna-Windows-x64-0.1.39-b40-Setup.exe) |
+| macOS ARM | Apple Silicon · macOS 14 Sonoma 或更高版本 | 0.1.82 Beta · build 83 | [下载](https://adamsonesoft.store/assets/downloads/tuna/Tuna-0.1.82-build83-Apple-Silicon.dmg) |
+| macOS Intel | Intel · macOS 12 Monterey 或更高版本 | 0.1.82 Beta · build 83 | [下载](https://adamsonesoft.store/assets/downloads/tuna/intel/Tuna-0.1.82-build83-Intel.dmg) |
+| Windows x64 | Windows 10 / 11 · x64 | 0.1.40 Beta · build 41 | [下载](https://adamsonesoft.store/tuna-win/Tuna-Windows-x64-0.1.40-b41-Setup.exe) |
 
 **[GitHub Releases 安装包和 SHA-256 校验值](https://github.com/DJADAMSONE/Tuna/releases)**
 
@@ -32,17 +32,18 @@ Tuna 将熟悉的播放列表管理、彩色波形、快速曲目选择和独立
 
 - 本地音乐资料库，支持多级文件夹、播放列表、收藏、搜索和播放历史，可将某一天的历史保存为播放列表。
 - 精细的多彩波形、音乐段落与节拍网格，支持最高 48 倍缩放。
-- SYNC 支持 1、2、4、8、12、16 或 32 小节的过渡，保持音高；可选 Signalsmith 和 Standard 算法。
+- SYNC 支持 1、2、4、8、12、16、24 或 32 小节的过渡，保持音高且 FX 自适应；可选 Signalsmith 和 Standard 算法。实验性 AUTO 时长仅限 macOS；两种平台均可手动选择。
 - 1–8 个 Cue 点、独立预听、播放队列，以及带均衡器、压缩器和播放边界的曲目编辑器。
 - 资料库诊断：检查缺失文件与节拍网格、分析波形及音乐结构、查找封面。
-- 网络电台：按国家浏览电台列表并收听直播。
+- 网络电台：按国家浏览电台列表，通过键盘/MIDI 选择和启动；本地曲目与电台平滑过渡。macOS 还支持导入自定义电台。
 - 单曲或播放列表连续循环，支持 SYNC 过渡并实时更新队列。
 - MIDI Learn、兼容控制器的 LED 状态反馈、可选 0 dB 音量上限、曲目选择与定位编码器、加速导航及曲目加载。
-- 可展开的控制面板：平滑 DUCK、可选人声频段衰减，8 个独立 Jingle 音效槽，支持拖放、循环、专用音量和 JINGLE SYNC。
+- 可展开的控制面板：平滑 DUCK、可选人声频段衰减，四个 Bank 共 32 个独立 Jingle 音效槽，支持拖放、循环、专用音量和 JINGLE SYNC。MIDI Slot 1–8 映射到当前 Bank。
+- 支持 Open Key、Camelot 或音名表示法的调性显示；曲目编辑器可用方向键导航并自动保存。
 
-## 新版功能 · 0.1.81 / 0.1.39
+## 新版功能 · 0.1.82 / 0.1.40
 
-[阅读完整版本说明](RELEASE-NOTES-0.1.81-0.1.39.md#简体中文)
+[阅读完整版本说明](RELEASE-NOTES-0.1.82-0.1.40.md#简体中文)
 
 ## 相关链接
 

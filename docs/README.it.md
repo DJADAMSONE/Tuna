@@ -22,9 +22,9 @@ Tuna riunisce gestione delle playlist, forme d’onda colorate, selezione rapida
 
 | Piattaforma | Requisiti | Versione | Scarica |
 |---|---|---|---|
-| macOS ARM | Apple Silicon · macOS 14 Sonoma o successivo | 0.1.81 Beta · build 82 | [Scarica](https://adamsonesoft.store/assets/downloads/tuna/Tuna-0.1.81-build82-Apple-Silicon.dmg) |
-| macOS Intel | Intel · macOS 12 Monterey o successivo | 0.1.81 Beta · build 82 | [Scarica](https://adamsonesoft.store/assets/downloads/tuna/intel/Tuna-0.1.81-build82-Intel.dmg) |
-| Windows x64 | Windows 10 / 11 · x64 | 0.1.39 Beta · build 40 | [Scarica](https://adamsonesoft.store/tuna-win/Tuna-Windows-x64-0.1.39-b40-Setup.exe) |
+| macOS ARM | Apple Silicon · macOS 14 Sonoma o successivo | 0.1.82 Beta · build 83 | [Scarica](https://adamsonesoft.store/assets/downloads/tuna/Tuna-0.1.82-build83-Apple-Silicon.dmg) |
+| macOS Intel | Intel · macOS 12 Monterey o successivo | 0.1.82 Beta · build 83 | [Scarica](https://adamsonesoft.store/assets/downloads/tuna/intel/Tuna-0.1.82-build83-Intel.dmg) |
+| Windows x64 | Windows 10 / 11 · x64 | 0.1.40 Beta · build 41 | [Scarica](https://adamsonesoft.store/tuna-win/Tuna-Windows-x64-0.1.40-b41-Setup.exe) |
 
 **[Installer e SHA-256 su GitHub Releases](https://github.com/DJADAMSONE/Tuna/releases)**
 
@@ -32,17 +32,18 @@ Tuna riunisce gestione delle playlist, forme d’onda colorate, selezione rapida
 
 - Libreria musicale locale con cartelle, playlist, preferiti, ricerca e cronologia. Salva un giorno della cronologia come playlist.
 - Forme d’onda multicolore dettagliate, sezioni musicali e griglie ritmiche; zoom fino a 48×.
-- Transizioni SYNC di 1, 2, 4, 8, 12, 16 o 32 battute mantenendo l’intonazione; algoritmi Signalsmith e Standard.
+- Transizioni SYNC di 1, 2, 4, 8, 12, 16, 24 o 32 battute mantenendo l’intonazione e con FX adattivi; algoritmi Signalsmith e Standard. Durata AUTO sperimentale solo su macOS; scelta manuale su entrambe le piattaforme.
 - Punti Cue 1–8, preascolto indipendente, coda e editor con equalizzatore, compressore e limiti di riproduzione.
 - Diagnostica della libreria: file mancanti, griglie ritmiche, analisi della forma d’onda e della struttura, ricerca delle copertine.
-- Radio Internet con elenchi delle stazioni per paese e riproduzione dal vivo.
+- Radio Internet con elenchi delle stazioni per paese, selezione e avvio da tastiera/MIDI e transizioni fluide tra brani e radio; macOS permette anche l’import di stazioni personalizzate.
 - Ripetizione continua di un brano o di una playlist con SYNC e coda aggiornata.
 - MIDI Learn, feedback LED dei controller compatibili, limite opzionale a 0 dB, encoder di selezione e ricerca, navigazione accelerata e caricamento dei brani.
-- Pannello a scomparsa: DUCK graduale con filtro vocale opzionale e otto jingle indipendenti con trascinamento, loop, volume dedicato e JINGLE SYNC.
+- Pannello a scomparsa: DUCK graduale con filtro vocale opzionale e 32 slot jingle indipendenti in quattro banchi, con trascinamento, loop, volume dedicato e JINGLE SYNC. MIDI Slot 1–8 segue il banco attivo.
+- Visualizzazione della tonalità in Open Key, Camelot o notazione musicale; navigazione con frecce e salvataggio automatico nell’editor dei brani.
 
-## Novità · 0.1.81 / 0.1.39
+## Novità · 0.1.82 / 0.1.40
 
-[Note di rilascio complete](RELEASE-NOTES-0.1.81-0.1.39.md#italiano)
+[Note di rilascio complete](RELEASE-NOTES-0.1.82-0.1.40.md#italiano)
 
 ## Link utili
 

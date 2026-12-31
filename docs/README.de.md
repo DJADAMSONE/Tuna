@@ -22,9 +22,9 @@ Tuna vereint vertraute Playlist-Verwaltung, farbige Wellenformen, schnelle Titel
 
 | Plattform | Voraussetzungen | Version | Herunterladen |
 |---|---|---|---|
-| macOS ARM | Apple Silicon · macOS 14 Sonoma oder neuer | 0.1.81 Beta · build 82 | [Herunterladen](https://adamsonesoft.store/assets/downloads/tuna/Tuna-0.1.81-build82-Apple-Silicon.dmg) |
-| macOS Intel | Intel · macOS 12 Monterey oder neuer | 0.1.81 Beta · build 82 | [Herunterladen](https://adamsonesoft.store/assets/downloads/tuna/intel/Tuna-0.1.81-build82-Intel.dmg) |
-| Windows x64 | Windows 10 / 11 · x64 | 0.1.39 Beta · build 40 | [Herunterladen](https://adamsonesoft.store/tuna-win/Tuna-Windows-x64-0.1.39-b40-Setup.exe) |
+| macOS ARM | Apple Silicon · macOS 14 Sonoma oder neuer | 0.1.82 Beta · build 83 | [Herunterladen](https://adamsonesoft.store/assets/downloads/tuna/Tuna-0.1.82-build83-Apple-Silicon.dmg) |
+| macOS Intel | Intel · macOS 12 Monterey oder neuer | 0.1.82 Beta · build 83 | [Herunterladen](https://adamsonesoft.store/assets/downloads/tuna/intel/Tuna-0.1.82-build83-Intel.dmg) |
+| Windows x64 | Windows 10 / 11 · x64 | 0.1.40 Beta · build 41 | [Herunterladen](https://adamsonesoft.store/tuna-win/Tuna-Windows-x64-0.1.40-b41-Setup.exe) |
 
 **[Installationsdateien und SHA-256 auf GitHub Releases](https://github.com/DJADAMSONE/Tuna/releases)**
 
@@ -32,17 +32,18 @@ Tuna vereint vertraute Playlist-Verwaltung, farbige Wellenformen, schnelle Titel
 
 - Lokale Musikbibliothek mit Ordnerstruktur, Playlists, Favoriten, Suche und Wiedergabeverlauf. Ein Tag lässt sich als Playlist speichern.
 - Detaillierte mehrfarbige Wellenformen, Songabschnitte und Beatgrids; Zoom bis 48×.
-- SYNC-Übergänge über 1, 2, 4, 8, 12, 16 oder 32 Takte mit Tonhöhenerhaltung; Signalsmith und Standard.
+- SYNC-Übergänge über 1, 2, 4, 8, 12, 16, 24 oder 32 Takte mit Tonhöhenerhaltung und adaptiven FX; Signalsmith und Standard. Experimentelle AUTO-Länge nur unter macOS; manuelle Längen auf beiden Plattformen.
 - Cue-Punkte 1–8, unabhängiges Vorhören, Warteschlange und Track-Editor mit EQ, Kompressor und Wiedergabegrenzen.
 - Bibliotheksdiagnose: fehlende Dateien, Beatgrids, Wellenform- und Strukturanalyse sowie Coversuche.
-- Internetradio mit Senderlisten nach Ländern und Live-Wiedergabe.
+- Internetradio mit Senderlisten nach Ländern, Auswahl und Start per Tastatur/MIDI sowie sanften Übergängen zwischen Titeln und Radio; unter macOS auch Import eigener Sender.
 - Nahtlose Wiederholung eines Titels oder einer Playlist mit SYNC und aktualisierter Warteschlange.
 - MIDI-Learn, LED-Rückmeldung kompatibler Controller, optionales 0-dB-Limit, Encoder für Auswahl und Positionssuche, beschleunigte Navigation und Titelladen.
-- Ausklappbare Bedienleiste: stufenloses DUCK mit optionalem Sprach-EQ sowie acht unabhängige Jingles mit Drag-and-drop, Loops, eigenem Pegel und JINGLE SYNC.
+- Ausklappbare Bedienleiste: stufenloses DUCK mit optionalem Sprach-EQ sowie 32 unabhängige Jingle-Plätze in vier Bänken mit Drag-and-drop, Loops, eigenem Pegel und JINGLE SYNC. MIDI Slot 1–8 folgt der aktiven Bank.
+- Tonartanzeige in Open Key, Camelot oder musikalischer Schreibweise; Pfeiltastennavigation und automatisches Speichern im Track-Editor.
 
-## Neue Funktionen · 0.1.81 / 0.1.39
+## Neue Funktionen · 0.1.82 / 0.1.40
 
-[Vollständige Versionshinweise](RELEASE-NOTES-0.1.81-0.1.39.md#deutsch)
+[Vollständige Versionshinweise](RELEASE-NOTES-0.1.82-0.1.40.md#deutsch)
 
 ## Nützliche Links
 

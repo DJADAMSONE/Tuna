@@ -22,9 +22,9 @@ Tuna brings familiar playlist organisation, colourful waveforms, fast track sele
 
 | Platform | Requirements | Version | Download |
 |---|---|---|---|
-| macOS ARM | Apple Silicon · macOS 14 Sonoma or later | 0.1.81 Beta · build 82 | [Download](https://adamsonesoft.store/assets/downloads/tuna/Tuna-0.1.81-build82-Apple-Silicon.dmg) |
-| macOS Intel | Intel · macOS 12 Monterey or later | 0.1.81 Beta · build 82 | [Download](https://adamsonesoft.store/assets/downloads/tuna/intel/Tuna-0.1.81-build82-Intel.dmg) |
-| Windows x64 | Windows 10 / 11 · x64 | 0.1.39 Beta · build 40 | [Download](https://adamsonesoft.store/tuna-win/Tuna-Windows-x64-0.1.39-b40-Setup.exe) |
+| macOS ARM | Apple Silicon · macOS 14 Sonoma or later | 0.1.82 Beta · build 83 | [Download](https://adamsonesoft.store/assets/downloads/tuna/Tuna-0.1.82-build83-Apple-Silicon.dmg) |
+| macOS Intel | Intel · macOS 12 Monterey or later | 0.1.82 Beta · build 83 | [Download](https://adamsonesoft.store/assets/downloads/tuna/intel/Tuna-0.1.82-build83-Intel.dmg) |
+| Windows x64 | Windows 10 / 11 · x64 | 0.1.40 Beta · build 41 | [Download](https://adamsonesoft.store/tuna-win/Tuna-Windows-x64-0.1.40-b41-Setup.exe) |
 
 **[Download from GitHub Releases (installers and SHA-256)](https://github.com/DJADAMSONE/Tuna/releases)**
 
@@ -32,17 +32,18 @@ Tuna brings familiar playlist organisation, colourful waveforms, fast track sele
 
 - Local music library with nested folders, playlists, favourites, search and playback history. Save a day of history as a playlist.
 - Detailed multicolour waveforms, song sections and beatgrids; zoom up to 48×.
-- SYNC transitions of 1, 2, 4, 8, 12, 16 or 32 bars, with pitch-preserving tempo adjustment; Signalsmith and Standard algorithms.
+- SYNC transitions of 1, 2, 4, 8, 12, 16, 24 or 32 bars, with pitch-preserving tempo adjustment and adaptive FX; Signalsmith and Standard algorithms. Experimental AUTO length is macOS-only; manual lengths remain available on both platforms.
 - Cue points 1–8, independent preview monitoring, queue and track editor with EQ, compressor and playback boundaries.
 - Library diagnostics: missing files, beatgrids, waveform and structure analysis, and artwork search.
-- Internet radio with station lists by country and live playback.
+- Internet radio with station lists by country, keyboard/MIDI selection and launch, and smooth transitions between tracks and radio; macOS also supports custom station import.
 - Continuous repeat playback for tracks and playlists with SYNC and an updated queue.
 - MIDI Learn, controller LED feedback (when supported), an optional 0 dB volume cap, selection and seek encoders, accelerated navigation and track loading.
-- Expandable performance panel: smooth DUCK with optional speech EQ and eight independent jingle slots with drag and drop, loops, dedicated volume and JINGLE SYNC.
+- Expandable performance panel: smooth DUCK with optional speech EQ and 32 independent jingle slots in four banks with drag and drop, loops, dedicated volume and JINGLE SYNC. MIDI Slot 1–8 maps to the active bank.
+- Choose Open Key, Camelot or musical notation for key display; arrow-key navigation and auto-save in the track editor.
 
-## What's new · 0.1.81 / 0.1.39
+## What's new · 0.1.82 / 0.1.40
 
-[Read the full release notes](docs/RELEASE-NOTES-0.1.81-0.1.39.md#english)
+[Read the full release notes](docs/RELEASE-NOTES-0.1.82-0.1.40.md#english)
 
 ## Useful links
 
