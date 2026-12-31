@@ -22,9 +22,9 @@ Tuna réunit une gestion intuitive des playlists, des formes d’onde colorées,
 
 | Plateforme | Configuration requise | Version | Télécharger |
 |---|---|---|---|
-| macOS ARM | Apple Silicon · macOS 14 Sonoma ou ultérieur | 0.1.84 Beta · build 85 | [Télécharger](https://adamsonesoft.store/assets/downloads/tuna/Tuna-0.1.84-build85-Apple-Silicon.dmg) |
-| macOS Intel | Intel · macOS 12 Monterey ou ultérieur | 0.1.84 Beta · build 85 | [Télécharger](https://adamsonesoft.store/assets/downloads/tuna/intel/Tuna-0.1.84-build85-Intel.dmg) |
-| Windows x64 | Windows 10 / 11 · x64 | 0.1.40 Beta · build 41 | [Télécharger](https://adamsonesoft.store/tuna-win/Tuna-Windows-x64-0.1.40-b41-Setup.exe) |
+| macOS ARM | Apple Silicon · macOS 14 Sonoma ou ultérieur | 0.1.85 Beta · build 86 | [Télécharger](https://adamsonesoft.store/assets/downloads/tuna/Tuna-0.1.85-build86-Apple-Silicon.dmg) |
+| macOS Intel | Intel · macOS 12 Monterey ou ultérieur | 0.1.85 Beta · build 86 | [Télécharger](https://adamsonesoft.store/assets/downloads/tuna/intel/Tuna-0.1.85-build86-Intel.dmg) |
+| Windows x64 | Windows 10 / 11 · x64 | 0.1.41 Beta · build 42 | [Télécharger](https://adamsonesoft.store/tuna-win/Tuna-Windows-x64-0.1.41-b42-Setup.exe) |
 
 **[Installateurs et SHA-256 sur GitHub Releases](https://github.com/DJADAMSONE/Tuna/releases)**
 
@@ -41,9 +41,9 @@ Tuna réunit une gestion intuitive des playlists, des formes d’onde colorées,
 - Panneau escamotable : DUCK progressif avec égalisation de la voix facultative et 32 emplacements de jingles indépendants dans quatre banques, avec glisser-déposer, boucles, volume dédié et JINGLE SYNC. MIDI Slot 1–8 suit la banque active.
 - Affichage de la tonalité en Open Key, Camelot ou notation musicale ; navigation et sauvegarde automatique dans l’éditeur de pistes.
 
-## Nouveautés · 0.1.84 / 0.1.40
+## Nouveautés · 0.1.85 / 0.1.41
 
-[Notes de version complètes](RELEASE-NOTES-0.1.84-0.1.40.md#français)
+[Notes de version complètes](RELEASE-NOTES-0.1.85-0.1.41.md#français)
 
 ## Liens utiles
 

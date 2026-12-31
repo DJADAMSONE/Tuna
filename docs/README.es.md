@@ -22,9 +22,9 @@ Tuna reúne la gestión familiar de listas, formas de onda en color, selección 
 
 | Plataforma | Requisitos | Versión | Descargar |
 |---|---|---|---|
-| macOS ARM | Apple Silicon · macOS 14 Sonoma o posterior | 0.1.84 Beta · build 85 | [Descargar](https://adamsonesoft.store/assets/downloads/tuna/Tuna-0.1.84-build85-Apple-Silicon.dmg) |
-| macOS Intel | Intel · macOS 12 Monterey o posterior | 0.1.84 Beta · build 85 | [Descargar](https://adamsonesoft.store/assets/downloads/tuna/intel/Tuna-0.1.84-build85-Intel.dmg) |
-| Windows x64 | Windows 10 / 11 · x64 | 0.1.40 Beta · build 41 | [Descargar](https://adamsonesoft.store/tuna-win/Tuna-Windows-x64-0.1.40-b41-Setup.exe) |
+| macOS ARM | Apple Silicon · macOS 14 Sonoma o posterior | 0.1.85 Beta · build 86 | [Descargar](https://adamsonesoft.store/assets/downloads/tuna/Tuna-0.1.85-build86-Apple-Silicon.dmg) |
+| macOS Intel | Intel · macOS 12 Monterey o posterior | 0.1.85 Beta · build 86 | [Descargar](https://adamsonesoft.store/assets/downloads/tuna/intel/Tuna-0.1.85-build86-Intel.dmg) |
+| Windows x64 | Windows 10 / 11 · x64 | 0.1.41 Beta · build 42 | [Descargar](https://adamsonesoft.store/tuna-win/Tuna-Windows-x64-0.1.41-b42-Setup.exe) |
 
 **[Instaladores y SHA-256 en GitHub Releases](https://github.com/DJADAMSONE/Tuna/releases)**
 
@@ -41,9 +41,9 @@ Tuna reúne la gestión familiar de listas, formas de onda en color, selección 
 - Panel desplegable: DUCK gradual con ecualización de voz opcional y 32 espacios de jingle independientes en cuatro bancos, con arrastrar y soltar, bucles, volumen propio y JINGLE SYNC. MIDI Slot 1–8 sigue el banco activo.
 - Visualización de tonalidad en Open Key, Camelot o notación musical; navegación con flechas y guardado automático en el editor.
 
-## Novedades · 0.1.84 / 0.1.40
+## Novedades · 0.1.85 / 0.1.41
 
-[Notas de versión completas](RELEASE-NOTES-0.1.84-0.1.40.md#español)
+[Notas de versión completas](RELEASE-NOTES-0.1.85-0.1.41.md#español)
 
 ## Enlaces útiles
 

@@ -22,9 +22,9 @@ Tuna brings familiar playlist organisation, colourful waveforms, fast track sele
 
 | Platform | Requirements | Version | Download |
 |---|---|---|---|
-| macOS ARM | Apple Silicon · macOS 14 Sonoma or later | 0.1.84 Beta · build 85 | [Download](https://adamsonesoft.store/assets/downloads/tuna/Tuna-0.1.84-build85-Apple-Silicon.dmg) |
-| macOS Intel | Intel · macOS 12 Monterey or later | 0.1.84 Beta · build 85 | [Download](https://adamsonesoft.store/assets/downloads/tuna/intel/Tuna-0.1.84-build85-Intel.dmg) |
-| Windows x64 | Windows 10 / 11 · x64 | 0.1.40 Beta · build 41 | [Download](https://adamsonesoft.store/tuna-win/Tuna-Windows-x64-0.1.40-b41-Setup.exe) |
+| macOS ARM | Apple Silicon · macOS 14 Sonoma or later | 0.1.85 Beta · build 86 | [Download](https://adamsonesoft.store/assets/downloads/tuna/Tuna-0.1.85-build86-Apple-Silicon.dmg) |
+| macOS Intel | Intel · macOS 12 Monterey or later | 0.1.85 Beta · build 86 | [Download](https://adamsonesoft.store/assets/downloads/tuna/intel/Tuna-0.1.85-build86-Intel.dmg) |
+| Windows x64 | Windows 10 / 11 · x64 | 0.1.41 Beta · build 42 | [Download](https://adamsonesoft.store/tuna-win/Tuna-Windows-x64-0.1.41-b42-Setup.exe) |
 
 **[Download from GitHub Releases (installers and SHA-256)](https://github.com/DJADAMSONE/Tuna/releases)**
 
@@ -41,9 +41,9 @@ Tuna brings familiar playlist organisation, colourful waveforms, fast track sele
 - Expandable performance panel: smooth DUCK with optional speech EQ and 32 independent jingle slots in four banks with drag and drop, loops, dedicated volume and JINGLE SYNC. MIDI Slot 1–8 maps to the active bank.
 - Choose Open Key, Camelot or musical notation for key display; arrow-key navigation and auto-save in the track editor.
 
-## What's new · 0.1.84 / 0.1.40
+## What's new · 0.1.85 / 0.1.41
 
-[Read the full release notes](docs/RELEASE-NOTES-0.1.84-0.1.40.md#english)
+[Read the full release notes](docs/RELEASE-NOTES-0.1.85-0.1.41.md#english)
 
 ## Useful links
 

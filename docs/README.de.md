@@ -22,9 +22,9 @@ Tuna vereint vertraute Playlist-Verwaltung, farbige Wellenformen, schnelle Titel
 
 | Plattform | Voraussetzungen | Version | Herunterladen |
 |---|---|---|---|
-| macOS ARM | Apple Silicon · macOS 14 Sonoma oder neuer | 0.1.84 Beta · build 85 | [Herunterladen](https://adamsonesoft.store/assets/downloads/tuna/Tuna-0.1.84-build85-Apple-Silicon.dmg) |
-| macOS Intel | Intel · macOS 12 Monterey oder neuer | 0.1.84 Beta · build 85 | [Herunterladen](https://adamsonesoft.store/assets/downloads/tuna/intel/Tuna-0.1.84-build85-Intel.dmg) |
-| Windows x64 | Windows 10 / 11 · x64 | 0.1.40 Beta · build 41 | [Herunterladen](https://adamsonesoft.store/tuna-win/Tuna-Windows-x64-0.1.40-b41-Setup.exe) |
+| macOS ARM | Apple Silicon · macOS 14 Sonoma oder neuer | 0.1.85 Beta · build 86 | [Herunterladen](https://adamsonesoft.store/assets/downloads/tuna/Tuna-0.1.85-build86-Apple-Silicon.dmg) |
+| macOS Intel | Intel · macOS 12 Monterey oder neuer | 0.1.85 Beta · build 86 | [Herunterladen](https://adamsonesoft.store/assets/downloads/tuna/intel/Tuna-0.1.85-build86-Intel.dmg) |
+| Windows x64 | Windows 10 / 11 · x64 | 0.1.41 Beta · build 42 | [Herunterladen](https://adamsonesoft.store/tuna-win/Tuna-Windows-x64-0.1.41-b42-Setup.exe) |
 
 **[Installationsdateien und SHA-256 auf GitHub Releases](https://github.com/DJADAMSONE/Tuna/releases)**
 
@@ -41,9 +41,9 @@ Tuna vereint vertraute Playlist-Verwaltung, farbige Wellenformen, schnelle Titel
 - Ausklappbare Bedienleiste: stufenloses DUCK mit optionalem Sprach-EQ sowie 32 unabhängige Jingle-Plätze in vier Bänken mit Drag-and-drop, Loops, eigenem Pegel und JINGLE SYNC. MIDI Slot 1–8 folgt der aktiven Bank.
 - Tonartanzeige in Open Key, Camelot oder musikalischer Schreibweise; Pfeiltastennavigation und automatisches Speichern im Track-Editor.
 
-## Neue Funktionen · 0.1.84 / 0.1.40
+## Neue Funktionen · 0.1.85 / 0.1.41
 
-[Vollständige Versionshinweise](RELEASE-NOTES-0.1.84-0.1.40.md#deutsch)
+[Vollständige Versionshinweise](RELEASE-NOTES-0.1.85-0.1.41.md#deutsch)
 
 ## Nützliche Links
 

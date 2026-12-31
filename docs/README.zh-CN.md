@@ -22,9 +22,9 @@ Tuna 将熟悉的播放列表管理、彩色波形、快速曲目选择和独立
 
 | 平台 | 系统要求 | 版本 | 下载 |
 |---|---|---|---|
-| macOS ARM | Apple Silicon · macOS 14 Sonoma 或更高版本 | 0.1.84 Beta · build 85 | [下载](https://adamsonesoft.store/assets/downloads/tuna/Tuna-0.1.84-build85-Apple-Silicon.dmg) |
-| macOS Intel | Intel · macOS 12 Monterey 或更高版本 | 0.1.84 Beta · build 85 | [下载](https://adamsonesoft.store/assets/downloads/tuna/intel/Tuna-0.1.84-build85-Intel.dmg) |
-| Windows x64 | Windows 10 / 11 · x64 | 0.1.40 Beta · build 41 | [下载](https://adamsonesoft.store/tuna-win/Tuna-Windows-x64-0.1.40-b41-Setup.exe) |
+| macOS ARM | Apple Silicon · macOS 14 Sonoma 或更高版本 | 0.1.85 Beta · build 86 | [下载](https://adamsonesoft.store/assets/downloads/tuna/Tuna-0.1.85-build86-Apple-Silicon.dmg) |
+| macOS Intel | Intel · macOS 12 Monterey 或更高版本 | 0.1.85 Beta · build 86 | [下载](https://adamsonesoft.store/assets/downloads/tuna/intel/Tuna-0.1.85-build86-Intel.dmg) |
+| Windows x64 | Windows 10 / 11 · x64 | 0.1.41 Beta · build 42 | [下载](https://adamsonesoft.store/tuna-win/Tuna-Windows-x64-0.1.41-b42-Setup.exe) |
 
 **[GitHub Releases 安装包和 SHA-256 校验值](https://github.com/DJADAMSONE/Tuna/releases)**
 
@@ -41,9 +41,9 @@ Tuna 将熟悉的播放列表管理、彩色波形、快速曲目选择和独立
 - 可展开的控制面板：平滑 DUCK、可选人声频段衰减，四个 Bank 共 32 个独立 Jingle 音效槽，支持拖放、循环、专用音量和 JINGLE SYNC。MIDI Slot 1–8 映射到当前 Bank。
 - 支持 Open Key、Camelot 或音名表示法的调性显示；曲目编辑器可用方向键导航并自动保存。
 
-## 新版功能 · 0.1.84 / 0.1.40
+## 新版功能 · 0.1.85 / 0.1.41
 
-[阅读完整版本说明](RELEASE-NOTES-0.1.84-0.1.40.md#简体中文)
+[阅读完整版本说明](RELEASE-NOTES-0.1.85-0.1.41.md#简体中文)
 
 ## 相关链接
 
